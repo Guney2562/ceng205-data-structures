@@ -1,0 +1,26 @@
+# Derleme çıktıları (build output)
+build/
+*.o
+*.obj
+*.out
+a.out
+*.exe
+
+# Çökme ve valgrind dökümleri (core dumps)
+core
+core.*
+vgcore.*
+
+# Hata ayıklayıcı / editör dosyaları
+*.dSYM/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.swp
+*~
+
+# İşletim sistemi çöpleri
+.DS_Store
+Thumbs.db
+desktop.ini
+*:Zone.Identifier
