@@ -24,3 +24,8 @@ vgcore.*
 Thumbs.db
 desktop.ini
 *:Zone.Identifier
+# Uzantısız derlenmiş programlar (ör. VS Code ▷ düğmesinin ürettiği "hello")
+/[0-9][0-9]-*/**/*
+!/[0-9][0-9]-*/**/
+!/[0-9][0-9]-*/**/*.*
+!/[0-9][0-9]-*/**/Makefile
