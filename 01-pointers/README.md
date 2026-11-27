@@ -1,9 +1,9 @@
-# 01. Pointer'lar: __TITLE__ ve *, pointer'ın bellekte ne olduğu
+# 01. Pointer'lar: __TITLE_ ve *, pointer'ın bellekte ne olduğu
 
 **Bölüm:** Bölüm 1 – C'de bellek
 
 ## Notlar
-<!-- Kendi cümlelerinle: benzetme, açıklama, önemli noktalar -->
+Pointer, başka bir değişkenin adresini tutan değişkendir. `&x` adresi verir, `*p` o adresteki değeri.
 
 ## Karmaşıklık (Complexity)
 | İşlem | Zaman (Time) | Alan (Space) |

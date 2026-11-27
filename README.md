@@ -32,7 +32,7 @@ make clean                    # build/ klasörünü sil
 
 | # | Konu | Durum |
 |---|---|---|
-| 01 | [Pointer'lar: & ve *, pointer'ın bellekte ne olduğu](01-pointers/) | ⬜ |
+| 01 | [Pointer'lar: & ve *, pointer'ın bellekte ne olduğu](01-pointers/) | 🟨 |
 | 02 | [Pointer aritmetiği, dizi ile pointer ilişkisi](02-pointer-arithmetic/) | ⬜ |
 | 03 | [Fonksiyona pointer geçirme (swap, call by value / reference)](03-pass-by-pointer/) | ⬜ |
 | 04 | [Pointer'a pointer (int **)](04-double-pointers/) | ⬜ |
